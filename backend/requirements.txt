@@ -1,1 +1,9 @@
+
+fastapi
+uvicorn[standard]
+groq
+python-dotenv
+pydantic
+pymupdf
+python-docx
 python-multipart
