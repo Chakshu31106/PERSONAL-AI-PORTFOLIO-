@@ -37,7 +37,7 @@ export default function ChatPage() {
     setError("");
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/chat", {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/chat`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -79,7 +79,7 @@ export default function ChatPage() {
           href="/"
           className="text-xl font-black tracking-widest text-[#b5f36b]"
         >
-          CHAKSHU.DEV
+          CHAKSHU
         </a>
 
         <a

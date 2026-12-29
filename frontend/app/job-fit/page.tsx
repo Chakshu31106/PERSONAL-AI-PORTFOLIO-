@@ -60,7 +60,7 @@ export default function JobFitPage() {
         formData.append("file", file);
 
         response = await fetch(
-          "http://127.0.0.1:8000/analyze-job/upload",
+          `${process.env.NEXT_PUBLIC_API_URL}/analyze-job/upload`,
           {
             method: "POST",
             body: formData,
@@ -71,7 +71,7 @@ export default function JobFitPage() {
       // Pasted job description
       else {
         response = await fetch(
-          "http://127.0.0.1:8000/analyze-job",
+          `${process.env.NEXT_PUBLIC_API_URL}/analyze-job`,
           {
             method: "POST",
             headers: {
