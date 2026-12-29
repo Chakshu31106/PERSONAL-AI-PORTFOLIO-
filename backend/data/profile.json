@@ -1,0 +1,110 @@
+{
+    "personal_information": {
+        "name": "Chakshu",
+        "location": null,
+        "email": "chakshu31106@gmail.com",
+        "phone": "+91-8571043952",
+        "github": "https://github.com/Chakshu31106",
+        "linkedin": "https://linkedin.com/in/Chakshu",
+        "introduction": null
+    },
+    "education": [
+        {
+            "institution": "IIT Roorkee",
+            "degree": "B.Tech in Computer Science and Engineering",
+            "start_year": 2025,
+            "end_year": 2029,
+            "cgpa": "7.425/10",
+            "relevant_coursework": [
+                "Data Structures and Algorithms",
+                "Design and Analysis of Algorithms",
+                "Computer Organization and Architecture",
+                "Object Oriented Programming"
+            ]
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "C++",
+            "C",
+            "Python",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "frameworks_and_libraries": [
+            "React",
+            "NumPy",
+            "Matplotlib",
+            "Pandas",
+            "PyTorch",
+            "Pydantic"
+        ],
+        "technologies_and_tools": [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Jupyter"
+        ],
+        "concepts": []
+    },
+    "projects": [
+        {
+            "name": "Smart Queue Token System",
+            "year": 2025,
+            "description": "Developed an FSM-driven digital queue management system that automates token generation, service acknowledgment, and user notifications, with complete verification through Verilog simulation and waveform analysis.",
+            "technologies": [
+                "Verilog HIDL (as written in resume)",
+                "FSM Design",
+                "Digital Logic",
+                "EDA Playground"
+            ]
+        },
+        {
+            "name": "Implied Volatility Surface Prediction",
+            "year": 2026,
+            "description": "Developed machine learning and interpolation-based models to reconstruct missing implied volatility values in options market data, engineering features from moneyness, strike prices, and temporal dependencies. Evaluated multiple approaches including volatility-surface interpolation techniques to improve prediction accuracy on a financial market dataset.",
+            "technologies": [
+                "Python",
+                "Pandas",
+                "NumPy",
+                "Jupyter Notebook"
+            ]
+        },
+        {
+            "name": "Codebase Visualizer App",
+            "year": 2026,
+            "description": "Built a full-stack codebase analysis tool (FastAPI + React Flow) that statically parses imports across 9+ languages and renders an interactive, auto-laid-out dependency graph with LoC-based complexity coloring. Integrated an LLM for on-demand file explanations, with an MD5 hash-based cache that avoids redundant API calls when file contents are unchanged.",
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "React",
+                "React Flow",
+                "Groq API"
+            ]
+        }
+    ],
+    "experience": [],
+    "achievements": [
+        {
+            "category": "Competitive Programming",
+            "platform": "Codeforces",
+            "handle": "Chakshu",
+            "current_rating": 1271
+        },
+        {
+            "category": "Competitive Programming",
+            "platform": "LeetCode",
+            "handle": "Chakshu31106",
+            "current_rating": 1470,
+            "problems_solved": 340
+        }
+    ],
+    "personal_traits": {
+        "strengths": [],
+        "weaknesses": [],
+        "interests": [],
+        "career_goals": [],
+        "work_style": []
+    }
+}
